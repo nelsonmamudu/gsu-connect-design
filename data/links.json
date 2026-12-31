@@ -1,1 +1,104 @@
-PLACEHOLDER
+{
+ "note": "Only links that answer HTTP 200 are shown on the Links page. Run python3 tools/build.py --links to re-check them.",
+ "missingDriveNote": "Design against the app on Google Drive: https://drive.google.com/file/d/1tNLYaHYkSHFxLvPcO7hKIrdsvcX4KCJS/view. It is listed on this page and on the Downloads page.",
+ "links": [
+  {
+   "group": "App and source",
+   "label": "Live app",
+   "url": "https://gsuconnect.com",
+   "note": "GSU Connect in production.",
+   "status": 200
+  },
+  {
+   "group": "App and source",
+   "label": "Design review on the side-by-side site",
+   "url": "https://gsu-connect-side-by-side.pages.dev",
+   "note": "The side-by-side site, with the six other apps. It runs on Cloudflare Pages.",
+   "status": 200
+  },
+  {
+   "group": "App and source",
+   "label": "Design against the app (PDF, Google Drive)",
+   "url": "https://drive.google.com/file/d/1tNLYaHYkSHFxLvPcO7hKIrdsvcX4KCJS/view",
+   "note": "The comparison PDF, 313 pages. It lives on Google Drive.",
+   "status": 200
+  },
+  {
+   "group": "App and source",
+   "label": "GSU-Connect on GitHub",
+   "url": "https://github.com/nelsonmamudu/GSU-Connect",
+   "note": "Source repo, main branch.",
+   "status": 200
+  },
+  {
+   "group": "Design source",
+   "label": "The Door Book",
+   "url": "https://github.com/nelsonmamudu/GSU-Connect/tree/main/docs/door-book",
+   "note": "docs/door-book: the 22 chapters and 667 screens, frames and specs.",
+   "status": 200
+  },
+  {
+   "group": "Design source",
+   "label": "Motion pack",
+   "url": "https://github.com/nelsonmamudu/GSU-Connect/tree/main/docs/motion",
+   "note": "docs/motion: the pattern library, tokens and per-screen motion.",
+   "status": 200
+  },
+  {
+   "group": "Design source",
+   "label": "Design against the app",
+   "url": "https://github.com/nelsonmamudu/GSU-Connect/tree/main/comparison/design-vs-app",
+   "note": "comparison/design-vs-app: the chapter READMEs and fresh app captures.",
+   "status": 200
+  },
+  {
+   "group": "Design source",
+   "label": "Door Book chapter 05 branch",
+   "url": "https://github.com/nelsonmamudu/GSU-Connect/tree/arena/ch05-posts",
+   "note": "arena/ch05-posts on GitHub.",
+   "status": 200
+  },
+  {
+   "group": "Plans and handover",
+   "label": "Chapter 04 handover",
+   "url": "https://github.com/nelsonmamudu/GSU-Connect/blob/main/docs/chapter04-handover.md",
+   "note": "docs/chapter04-handover.md.",
+   "status": 200
+  },
+  {
+   "group": "Plans and handover",
+   "label": "Prototype fidelity plan",
+   "url": "https://github.com/nelsonmamudu/GSU-Connect/blob/main/docs/prototype-fidelity-plan.md",
+   "note": "docs/prototype-fidelity-plan.md.",
+   "status": 200
+  },
+  {
+   "group": "Plans and handover",
+   "label": "Phase 1 staging plan",
+   "url": "https://github.com/nelsonmamudu/GSU-Connect/blob/main/docs/phase1-staging-plan.md",
+   "note": "docs/phase1-staging-plan.md.",
+   "status": 200
+  },
+  {
+   "group": "Plans and handover",
+   "label": "Notice expiry production plan",
+   "url": "https://github.com/nelsonmamudu/GSU-Connect/blob/main/docs/notice-expiry-production-plan.md",
+   "note": "docs/notice-expiry-production-plan.md.",
+   "status": 200
+  },
+  {
+   "group": "Plans and handover",
+   "label": "Before-launch checklist",
+   "url": "https://github.com/nelsonmamudu/GSU-Connect/tree/main/docs/before-launch-checklist",
+   "note": "docs/before-launch-checklist: live test plan and progress.",
+   "status": 200
+  },
+  {
+   "group": "Plans and handover",
+   "label": "Design final alignment",
+   "url": "https://github.com/nelsonmamudu/GSU-Connect/blob/main/docs/design-final-alignment.md",
+   "note": "docs/design-final-alignment.md.",
+   "status": 200
+  }
+ ]
+}
