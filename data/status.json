@@ -1,0 +1,5355 @@
+{
+ "note": "Per-row status. Edit status to approved, waiting or not_done, and edit note as needed. Counts on the site are computed from this file.",
+ "statuses": [
+  {
+   "id": "approved",
+   "name": "Done and approved"
+  },
+  {
+   "id": "waiting",
+   "name": "Done, waiting for approval"
+  },
+  {
+   "id": "not_done",
+   "name": "Not done yet"
+  }
+ ],
+ "rows": {
+  "1": {
+   "id": "splash",
+   "chapter": "01",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "launch"
+  },
+  "2": {
+   "id": "onb-1",
+   "chapter": "01",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "launch"
+  },
+  "3": {
+   "id": "onb-2",
+   "chapter": "01",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "launch"
+  },
+  "4": {
+   "id": "onb-3",
+   "chapter": "01",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "launch"
+  },
+  "5": {
+   "id": "auth-welcome",
+   "chapter": "01",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "launch"
+  },
+  "6": {
+   "id": "guest-home",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "auth"
+  },
+  "7": {
+   "id": "guest-gate",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "auth"
+  },
+  "8": {
+   "id": "login-lookup",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "auth"
+  },
+  "9": {
+   "id": "signin",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "auth"
+  },
+  "10": {
+   "id": "signin-typing",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "auth"
+  },
+  "11": {
+   "id": "signin-error",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "auth"
+  },
+  "12": {
+   "id": "human-check",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "auth"
+  },
+  "13": {
+   "id": "signout-system",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "auth"
+  },
+  "14": {
+   "id": "faceid",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "auth"
+  },
+  "15": {
+   "id": "applock-offer",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "16": {
+   "id": "applock-why",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "17": {
+   "id": "applock-locked",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "18": {
+   "id": "forgot",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "19": {
+   "id": "forgot-sent",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "20": {
+   "id": "pw-new",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "21": {
+   "id": "su-role",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "22": {
+   "id": "su-lecturer",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "23": {
+   "id": "su-staff",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "24": {
+   "id": "su-applicant",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "25": {
+   "id": "su-graduate",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "26": {
+   "id": "su-id",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "27": {
+   "id": "su-id-format",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "28": {
+   "id": "su-id-exists",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "29": {
+   "id": "su-details",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "30": {
+   "id": "su-photo-sheet",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "31": {
+   "id": "su-dept-list",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "32": {
+   "id": "su-level-list",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "33": {
+   "id": "su-handle-taken",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "34": {
+   "id": "su-email",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "35": {
+   "id": "su-email-code",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "36": {
+   "id": "su-code-wrong",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "37": {
+   "id": "su-code-expired",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "38": {
+   "id": "su-password",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "39": {
+   "id": "su-terms",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "40": {
+   "id": "su-proof",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "41": {
+   "id": "su-proof-camera",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "42": {
+   "id": "su-proof-review",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "43": {
+   "id": "su-vouch-pick",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "44": {
+   "id": "su-under18",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "45": {
+   "id": "su-invite",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "46": {
+   "id": "su-invite-bad",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "47": {
+   "id": "su-pending",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "48": {
+   "id": "su-rejected",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "49": {
+   "id": "su-moreinfo",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "50": {
+   "id": "su-edit-waiting",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "51": {
+   "id": "su-approved",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "52": {
+   "id": "su-under16",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "53": {
+   "id": "su-vouch-wait",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "54": {
+   "id": "su-vouch-declined",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "55": {
+   "id": "su-staff-email",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "56": {
+   "id": "su-staff-email-expired",
+   "chapter": "02",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "57": {
+   "id": "setup-courses",
+   "chapter": "03",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "setup"
+  },
+  "58": {
+   "id": "setup-interests",
+   "chapter": "03",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "setup"
+  },
+  "59": {
+   "id": "setup-follow",
+   "chapter": "03",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "setup"
+  },
+  "60": {
+   "id": "setup-notifs",
+   "chapter": "03",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "setup"
+  },
+  "61": {
+   "id": "setup-done",
+   "chapter": "03",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "setup"
+  },
+  "62": {
+   "id": "perm-push",
+   "chapter": "03",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "setup"
+  },
+  "63": {
+   "id": "perm-camera",
+   "chapter": "03",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "setup"
+  },
+  "64": {
+   "id": "perm-photos",
+   "chapter": "03",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "setup"
+  },
+  "65": {
+   "id": "perm-location",
+   "chapter": "03",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "setup"
+  },
+  "66": {
+   "id": "add-to-home",
+   "chapter": "03",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "setup"
+  },
+  "67": {
+   "id": "perm-push-off",
+   "chapter": "03",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "setup"
+  },
+  "68": {
+   "id": "perm-denied-set",
+   "chapter": "03",
+   "status": "waiting",
+   "note": "Parked. Built and captured with a six-panel sheet, but not signed off (row 68 is excluded from 1–73).",
+   "fresh_capture": true,
+   "fresh_folder": "setup"
+  },
+  "69": {
+   "id": "home-foryou",
+   "chapter": "04",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "70": {
+   "id": "home-foryou-anon",
+   "chapter": "04",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "71": {
+   "id": "home-following",
+   "chapter": "04",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "72": {
+   "id": "home-campus",
+   "chapter": "04",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "73": {
+   "id": "home-loading",
+   "chapter": "04",
+   "status": "approved",
+   "note": "Signed off. Row is in 1–73 (row 68 is parked); fresh app capture and six-panel sheet are in comparison/design-vs-app/.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "74": {
+   "id": "home-refresh",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "75": {
+   "id": "home-newposts",
+   "chapter": "04",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "76": {
+   "id": "home-reactions",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "77": {
+   "id": "home-like-burst",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "78": {
+   "id": "post-menu",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "79": {
+   "id": "share-sheet",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "80": {
+   "id": "report-reasons",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "81": {
+   "id": "report-selfharm",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "82": {
+   "id": "report-done",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "83": {
+   "id": "block-confirm",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "84": {
+   "id": "home-offline",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "85": {
+   "id": "home-poll",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "86": {
+   "id": "post-multi",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "87": {
+   "id": "post-video",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "88": {
+   "id": "post-voice-text",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "89": {
+   "id": "post-cards",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "90": {
+   "id": "poll-before",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "91": {
+   "id": "poll-final",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "92": {
+   "id": "reshare-sheet",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "93": {
+   "id": "reshare-quote",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "94": {
+   "id": "post-reshared",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "95": {
+   "id": "home-sponsored",
+   "chapter": "04",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "96": {
+   "id": "home-empty-following",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "97": {
+   "id": "post-own-menu",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "98": {
+   "id": "post-delete-confirm",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "Chapter 05 is not done yet. A fresh capture exists, but the chapter is outside the built set.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "99": {
+   "id": "post-recently-deleted",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "Chapter 05 is not done yet. A fresh capture exists, but the chapter is outside the built set.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "100": {
+   "id": "post-archived",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "101": {
+   "id": "post-states",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "102": {
+   "id": "post-hidden",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "103": {
+   "id": "home-hashtag",
+   "chapter": "04",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "104": {
+   "id": "home-dept",
+   "chapter": "04",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "105": {
+   "id": "dept-members",
+   "chapter": "04",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "106": {
+   "id": "dept-menu",
+   "chapter": "04",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "107": {
+   "id": "today-states",
+   "chapter": "04",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "108": {
+   "id": "feed-exam-mode",
+   "chapter": "04",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "109": {
+   "id": "feed-ends",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "110": {
+   "id": "feed-order",
+   "chapter": "04",
+   "status": "waiting",
+   "note": "Chapter 04 row after 73. Built and captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "111": {
+   "id": "home-pending",
+   "chapter": "04",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "112": {
+   "id": "report-details",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "113": {
+   "id": "post-detail",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "Chapter 05 is not done yet. A fresh capture exists, but the chapter is outside the built set.",
+   "fresh_capture": true,
+   "fresh_folder": "home"
+  },
+  "114": {
+   "id": "photo-fullscreen",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "115": {
+   "id": "comments-sheet",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "116": {
+   "id": "comment-typing",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "117": {
+   "id": "comment-thread",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "118": {
+   "id": "comment-menu-other",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "119": {
+   "id": "comment-menu-own",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "120": {
+   "id": "post-delete-comment",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "121": {
+   "id": "comments-empty",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "122": {
+   "id": "post-held",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "123": {
+   "id": "post-removed",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "124": {
+   "id": "compose-suggest",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "125": {
+   "id": "link-preview",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "126": {
+   "id": "leaving-app",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "127": {
+   "id": "reactions-list",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "128": {
+   "id": "post-edit",
+   "chapter": "05",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 05 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "129": {
+   "id": "pulse-feed",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "130": {
+   "id": "pulse-detail",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "131": {
+   "id": "pulse-compose",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "132": {
+   "id": "gists-mine",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "133": {
+   "id": "gist-menu-other",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "134": {
+   "id": "gist-menu-own",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "135": {
+   "id": "gist-delete-confirm",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "136": {
+   "id": "gist-attach",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "137": {
+   "id": "gist-media-feed",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "138": {
+   "id": "gist-react",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "139": {
+   "id": "gist-under18",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "140": {
+   "id": "anon-staff-view",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "141": {
+   "id": "gist-blocked",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "142": {
+   "id": "gist-sent",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "143": {
+   "id": "anon-comments-off",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "144": {
+   "id": "anon-comment-menu",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "145": {
+   "id": "anon-near-you",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "146": {
+   "id": "anon-states",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "147": {
+   "id": "anon-off",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "148": {
+   "id": "anon-search",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "149": {
+   "id": "pulse-explainer",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "150": {
+   "id": "pulse-trending",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "151": {
+   "id": "pulse-hidden",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "152": {
+   "id": "pulse-voice",
+   "chapter": "06",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 06 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "153": {
+   "id": "create-camera",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "154": {
+   "id": "cam-tools",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "155": {
+   "id": "edit-text",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "156": {
+   "id": "edit-stickers",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "157": {
+   "id": "edit-draw",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "158": {
+   "id": "sticker-packs",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "159": {
+   "id": "sticker-pack-detail",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "160": {
+   "id": "edit-music",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "161": {
+   "id": "edit-crop",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "162": {
+   "id": "create-multi",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "163": {
+   "id": "gallery-albums",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "164": {
+   "id": "video-trim",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "165": {
+   "id": "clip-tools",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "166": {
+   "id": "clip-recording",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "167": {
+   "id": "clip-review",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "168": {
+   "id": "create-video",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "169": {
+   "id": "create-captured",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "170": {
+   "id": "create-share",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "171": {
+   "id": "place-search",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "172": {
+   "id": "tag-people",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "173": {
+   "id": "close-friends",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "174": {
+   "id": "class-group-pick",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "175": {
+   "id": "moment-audience",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "176": {
+   "id": "voice-review",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "177": {
+   "id": "drafts",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "178": {
+   "id": "upload-failed",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "179": {
+   "id": "details-anon-on",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "180": {
+   "id": "event-create-2",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "181": {
+   "id": "topic-pick",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "182": {
+   "id": "quick-poll",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "183": {
+   "id": "meme-templates",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "184": {
+   "id": "meme-edit",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "185": {
+   "id": "create-audience",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "186": {
+   "id": "create-text",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "187": {
+   "id": "create-poll",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "188": {
+   "id": "create-voice",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "189": {
+   "id": "create-gallery",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "190": {
+   "id": "create-uploading",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "191": {
+   "id": "create-posted",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "192": {
+   "id": "create-discard",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "193": {
+   "id": "content-types",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "194": {
+   "id": "create-menu",
+   "chapter": "07",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 07 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "195": {
+   "id": "moments-viewer",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "196": {
+   "id": "moment-reply",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "197": {
+   "id": "moment-menu",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "198": {
+   "id": "moments-mine",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "199": {
+   "id": "moment-mine-play",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "200": {
+   "id": "moment-noviewers",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "201": {
+   "id": "moment-reply-sent",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "202": {
+   "id": "moment-video",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "203": {
+   "id": "moments-history",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "204": {
+   "id": "moment-states",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "205": {
+   "id": "notice-story",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "206": {
+   "id": "notice-react",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "207": {
+   "id": "clips-viewer",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "208": {
+   "id": "clip-menu",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "209": {
+   "id": "sound-page",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "210": {
+   "id": "tip-sheet",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "211": {
+   "id": "tip-sent",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "212": {
+   "id": "tip-failed",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "213": {
+   "id": "clip-comment-box",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "214": {
+   "id": "clips-tabs-states",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "215": {
+   "id": "clips-intro",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "216": {
+   "id": "clips-how",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "217": {
+   "id": "clips-create",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "218": {
+   "id": "clips-publish",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "219": {
+   "id": "clips-comments",
+   "chapter": "08",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 08 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "220": {
+   "id": "explore-home",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "221": {
+   "id": "search-focus",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "222": {
+   "id": "search-recent",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "223": {
+   "id": "search-results",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "224": {
+   "id": "search-people-tab",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "225": {
+   "id": "explore-filters",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "226": {
+   "id": "reps-lecturers",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "227": {
+   "id": "study-partners",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "228": {
+   "id": "clubs",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "229": {
+   "id": "qr-results",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "230": {
+   "id": "explore-states",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "231": {
+   "id": "course-page",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "232": {
+   "id": "invites-mine",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "233": {
+   "id": "search-empty",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "234": {
+   "id": "explore-people",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "235": {
+   "id": "qr-scan",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "236": {
+   "id": "explore-invite",
+   "chapter": "09",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 09 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "237": {
+   "id": "clash-hub",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "238": {
+   "id": "clash-voted",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "239": {
+   "id": "clash-hot-take",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "240": {
+   "id": "contest-entry",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "241": {
+   "id": "drop-states",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "242": {
+   "id": "drop-types",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "243": {
+   "id": "friends-drop",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "244": {
+   "id": "spotlight-nominate",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "245": {
+   "id": "streak-lost",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "246": {
+   "id": "streak-milestones",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "247": {
+   "id": "points-page",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "248": {
+   "id": "badge-page",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "249": {
+   "id": "share-pictures",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "250": {
+   "id": "clash-leaderboard",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "251": {
+   "id": "clash-photo",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "252": {
+   "id": "drop-intro",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "253": {
+   "id": "drop-play",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "254": {
+   "id": "drop-result",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "255": {
+   "id": "spotlight",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "256": {
+   "id": "streak-detail",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "257": {
+   "id": "streak-milestone",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "258": {
+   "id": "wrapped-1",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "259": {
+   "id": "wrapped-2",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "260": {
+   "id": "wrapped-3",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "261": {
+   "id": "wrapped-4",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "262": {
+   "id": "wrapped-5",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "263": {
+   "id": "wrapped-not-ready",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "264": {
+   "id": "live-room",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "265": {
+   "id": "live-list",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "266": {
+   "id": "live-start",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "267": {
+   "id": "live-host",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "268": {
+   "id": "live-speak-allowed",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "269": {
+   "id": "live-ended",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "270": {
+   "id": "live-minibar",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "271": {
+   "id": "live-menu",
+   "chapter": "10",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 10 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "272": {
+   "id": "chats-list",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "273": {
+   "id": "chats-unread",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "274": {
+   "id": "chats-archived",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "275": {
+   "id": "chat-swipe-actions",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "276": {
+   "id": "chats-search",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "277": {
+   "id": "request-open",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "278": {
+   "id": "chat-info",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "279": {
+   "id": "chat-search-in",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "280": {
+   "id": "chat-media",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "281": {
+   "id": "starred",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "282": {
+   "id": "chats-swipe",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "283": {
+   "id": "chat-requests",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "284": {
+   "id": "chat-new",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "285": {
+   "id": "group-new",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "286": {
+   "id": "chat-thread",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "287": {
+   "id": "chat-typing",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "288": {
+   "id": "chat-menu",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "289": {
+   "id": "msg-menu-mine",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "290": {
+   "id": "msg-menu-other",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "291": {
+   "id": "delete-msg",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "292": {
+   "id": "msg-deleted",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "293": {
+   "id": "msg-info",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "294": {
+   "id": "forward-pick",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "295": {
+   "id": "reactions-all",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "296": {
+   "id": "emoji-keyboard",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "297": {
+   "id": "send-photo",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "298": {
+   "id": "photo-viewer",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "299": {
+   "id": "send-file-loc",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "300": {
+   "id": "chat-poll-make",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "301": {
+   "id": "chat-contact-event",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "302": {
+   "id": "voice-locked",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "303": {
+   "id": "bubble-types",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "304": {
+   "id": "msg-not-sent",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "305": {
+   "id": "chat-new-msgs",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "306": {
+   "id": "group-mention",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "307": {
+   "id": "group-pick",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "308": {
+   "id": "group-setup",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "309": {
+   "id": "class-group-new",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "310": {
+   "id": "group-info-edit",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "311": {
+   "id": "group-member-menu",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "312": {
+   "id": "mute-times",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "313": {
+   "id": "leave-group",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "314": {
+   "id": "join-class-room",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "315": {
+   "id": "official-channel",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "316": {
+   "id": "class-chat-extras",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "317": {
+   "id": "chat-blocked",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "318": {
+   "id": "cant-message",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "319": {
+   "id": "chat-report",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "320": {
+   "id": "chat-privacy",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "321": {
+   "id": "chat-empty-fail",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "322": {
+   "id": "chat-reply",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "323": {
+   "id": "chat-voice",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "324": {
+   "id": "chat-attach",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "325": {
+   "id": "chat-group",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "326": {
+   "id": "group-info",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "327": {
+   "id": "chat-course",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "328": {
+   "id": "chat-call",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "329": {
+   "id": "chat-delete",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "330": {
+   "id": "chats-empty",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "331": {
+   "id": "anon-chat-start",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "332": {
+   "id": "anon-chat-thread",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "333": {
+   "id": "campus-today",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "334": {
+   "id": "class-radar",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "335": {
+   "id": "class-radar-post",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "336": {
+   "id": "call-incoming",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "337": {
+   "id": "call-list",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "338": {
+   "id": "video-call",
+   "chapter": "11",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 11 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "339": {
+   "id": "campus-offline",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "340": {
+   "id": "timetable-day",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "341": {
+   "id": "class-add",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "342": {
+   "id": "timetable-free",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "343": {
+   "id": "calendar-month",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "344": {
+   "id": "deadline-detail",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "345": {
+   "id": "exam-clash",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "346": {
+   "id": "timetable-week",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "347": {
+   "id": "class-detail",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "348": {
+   "id": "class-page-menu",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "349": {
+   "id": "notices-list",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "350": {
+   "id": "notices-search",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "351": {
+   "id": "notice-actions",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "352": {
+   "id": "notice-attachment",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "353": {
+   "id": "emergency-student",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "354": {
+   "id": "my-submissions",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "355": {
+   "id": "notice-detail",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "356": {
+   "id": "pq-list",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "357": {
+   "id": "pq-course",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "358": {
+   "id": "pq-answers",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "359": {
+   "id": "pq-detail",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "360": {
+   "id": "gpa-calc",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "361": {
+   "id": "gpa-add-course",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "362": {
+   "id": "gpa-history",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "363": {
+   "id": "gpa-result",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "364": {
+   "id": "library-home",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "365": {
+   "id": "book-detail",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "366": {
+   "id": "library-upload",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "367": {
+   "id": "library-upload-done",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "368": {
+   "id": "library-mine",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "369": {
+   "id": "offline-files",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "370": {
+   "id": "focus-timer",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "371": {
+   "id": "focus-states",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "372": {
+   "id": "deals-list",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "373": {
+   "id": "deal-states",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "374": {
+   "id": "campus-map",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "375": {
+   "id": "map-places",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "376": {
+   "id": "office-student",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "377": {
+   "id": "office-student-page",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "378": {
+   "id": "library-states",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "379": {
+   "id": "timetable-exams",
+   "chapter": "12",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 12 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "380": {
+   "id": "checkin-student",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "381": {
+   "id": "checkin-states",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "382": {
+   "id": "checkin-why",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "383": {
+   "id": "attendance-mine",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "384": {
+   "id": "lect-class-pick",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "385": {
+   "id": "roster-flagged",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "386": {
+   "id": "attendance-export",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "387": {
+   "id": "checkin-success",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "388": {
+   "id": "checkin-wrong",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "389": {
+   "id": "checkin-gps",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "390": {
+   "id": "checkin-lecturer-start",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "391": {
+   "id": "checkin-lecturer-code",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "392": {
+   "id": "checkin-end-confirm",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "393": {
+   "id": "checkin-roster",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "394": {
+   "id": "checkin-projector",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "395": {
+   "id": "checkin-summary",
+   "chapter": "13",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 13 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "396": {
+   "id": "market-home",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "397": {
+   "id": "market-search",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "398": {
+   "id": "market-category",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "399": {
+   "id": "market-nothing",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "400": {
+   "id": "market-loading",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "401": {
+   "id": "market-listing",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "402": {
+   "id": "seller-page",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "403": {
+   "id": "market-report-item",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "404": {
+   "id": "market-saved",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "405": {
+   "id": "market-sell",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "406": {
+   "id": "market-waiting",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "407": {
+   "id": "market-live",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "408": {
+   "id": "market-refused",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "409": {
+   "id": "market-mine",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "410": {
+   "id": "market-edit",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "411": {
+   "id": "market-sold-sheet",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "412": {
+   "id": "market-remove-confirm",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "413": {
+   "id": "market-boost",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "414": {
+   "id": "market-cant-18",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "415": {
+   "id": "market-cant-unverified",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "416": {
+   "id": "rides-home",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "417": {
+   "id": "rides-where",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "418": {
+   "id": "rides-nobody",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "419": {
+   "id": "rides-accepted",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "420": {
+   "id": "rides-arrived",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "421": {
+   "id": "rides-pay",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "422": {
+   "id": "rides-offer",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "423": {
+   "id": "rides-published",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "424": {
+   "id": "rides-inbox",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "425": {
+   "id": "rides-request",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "426": {
+   "id": "rides-requested",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "427": {
+   "id": "rides-tracking",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "428": {
+   "id": "rides-chat",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "429": {
+   "id": "rides-split",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "430": {
+   "id": "rides-safety",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "431": {
+   "id": "rides-leave",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "432": {
+   "id": "rides-rate",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "433": {
+   "id": "rides-empty",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "434": {
+   "id": "events-home",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "435": {
+   "id": "event-detail",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "436": {
+   "id": "event-going",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "437": {
+   "id": "event-ticket",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "438": {
+   "id": "ticket-pay",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "439": {
+   "id": "ticket-pay-failed",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "440": {
+   "id": "ticket-refund",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "441": {
+   "id": "tickets-mine",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "442": {
+   "id": "ticket-used",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "443": {
+   "id": "event-cancelled",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "444": {
+   "id": "event-owner",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "445": {
+   "id": "event-guests",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "446": {
+   "id": "event-scan",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "447": {
+   "id": "event-edit",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "448": {
+   "id": "event-cancel-confirm",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "449": {
+   "id": "event-create",
+   "chapter": "14",
+   "status": "waiting",
+   "note": "Chapter 14 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "market14"
+  },
+  "450": {
+   "id": "profile-me",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "451": {
+   "id": "profile-clips",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "452": {
+   "id": "profile-moments-tab",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "453": {
+   "id": "profile-photo-sheet",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "454": {
+   "id": "profile-about",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "455": {
+   "id": "edit-profile-more",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "456": {
+   "id": "person-menu",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "457": {
+   "id": "connect-states",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "458": {
+   "id": "connections-rest",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "459": {
+   "id": "profile-roles",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "460": {
+   "id": "profile-missing",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "461": {
+   "id": "saved-collections",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "462": {
+   "id": "profile-other",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "463": {
+   "id": "profile-private",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "464": {
+   "id": "profile-edit",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "465": {
+   "id": "profile-badges",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "466": {
+   "id": "profile-themes",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "467": {
+   "id": "theme-preview",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "468": {
+   "id": "profile-frames",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "469": {
+   "id": "plus-sheet",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "470": {
+   "id": "plus-pay",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "471": {
+   "id": "plus-paid",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "472": {
+   "id": "plus-failed",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "473": {
+   "id": "plus-manage",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "474": {
+   "id": "plus-cancel",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "475": {
+   "id": "profile-followers",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "476": {
+   "id": "profile-qr",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "477": {
+   "id": "profile-qr-back",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "478": {
+   "id": "connect-card-reset",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "479": {
+   "id": "connect-reset-confirm",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "480": {
+   "id": "card-scanned",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "481": {
+   "id": "card-styles",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "482": {
+   "id": "card-wallet",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "483": {
+   "id": "profile-lecturer",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "484": {
+   "id": "profile-saved",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "485": {
+   "id": "profile-requests",
+   "chapter": "15",
+   "status": "waiting",
+   "note": "Chapter 15 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "profile15"
+  },
+  "486": {
+   "id": "notifs",
+   "chapter": "16",
+   "status": "waiting",
+   "note": "Chapter 16 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "notifs16"
+  },
+  "487": {
+   "id": "notif-types",
+   "chapter": "16",
+   "status": "waiting",
+   "note": "Chapter 16 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "notifs16"
+  },
+  "488": {
+   "id": "notif-rows-more",
+   "chapter": "16",
+   "status": "waiting",
+   "note": "Chapter 16 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "notifs16"
+  },
+  "489": {
+   "id": "notif-filters",
+   "chapter": "16",
+   "status": "waiting",
+   "note": "Chapter 16 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "notifs16"
+  },
+  "490": {
+   "id": "vouch-request",
+   "chapter": "16",
+   "status": "waiting",
+   "note": "Chapter 16 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "notifs16"
+  },
+  "491": {
+   "id": "notifs-empty",
+   "chapter": "16",
+   "status": "waiting",
+   "note": "Chapter 16 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "notifs16"
+  },
+  "492": {
+   "id": "lockscreen",
+   "chapter": "16",
+   "status": "waiting",
+   "note": "Chapter 16 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "notifs16"
+  },
+  "493": {
+   "id": "lockscreen-actions",
+   "chapter": "16",
+   "status": "waiting",
+   "note": "Chapter 16 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "notifs16"
+  },
+  "494": {
+   "id": "lock-snoozed",
+   "chapter": "16",
+   "status": "waiting",
+   "note": "Chapter 16 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "notifs16"
+  },
+  "495": {
+   "id": "widget",
+   "chapter": "16",
+   "status": "waiting",
+   "note": "Chapter 16 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "notifs16"
+  },
+  "496": {
+   "id": "widget-more",
+   "chapter": "16",
+   "status": "waiting",
+   "note": "Chapter 16 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "notifs16"
+  },
+  "497": {
+   "id": "widget-gallery",
+   "chapter": "16",
+   "status": "waiting",
+   "note": "Chapter 16 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "notifs16"
+  },
+  "498": {
+   "id": "settings-home",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "499": {
+   "id": "settings-account",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "500": {
+   "id": "settings-devices",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "501": {
+   "id": "twostep-setup",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "502": {
+   "id": "data-saver-choices",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "503": {
+   "id": "download-data-states",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "504": {
+   "id": "settings-privacy",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "505": {
+   "id": "settings-applock",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "506": {
+   "id": "settings-anon-feed",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "507": {
+   "id": "settings-notifs",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "508": {
+   "id": "settings-notifs-chats",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "509": {
+   "id": "settings-quiet",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "510": {
+   "id": "settings-appearance",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "511": {
+   "id": "settings-visual",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "512": {
+   "id": "settings-data",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "513": {
+   "id": "settings-blocked",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "514": {
+   "id": "settings-muted",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "515": {
+   "id": "settings-download-data",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "516": {
+   "id": "settings-safety",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "517": {
+   "id": "moderation-how",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "518": {
+   "id": "my-reports",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "519": {
+   "id": "my-strikes",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "520": {
+   "id": "appeal-write",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "521": {
+   "id": "verify-request",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "522": {
+   "id": "account-correct",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "523": {
+   "id": "settings-mistakes",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "524": {
+   "id": "get-help",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "525": {
+   "id": "settings-help",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "526": {
+   "id": "help-rest",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "527": {
+   "id": "settings-about",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "528": {
+   "id": "terms-page",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "529": {
+   "id": "legal-contents",
+   "chapter": "02",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "530": {
+   "id": "legal-privacy",
+   "chapter": "02",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "531": {
+   "id": "legal-guidelines",
+   "chapter": "02",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "532": {
+   "id": "su-failed",
+   "chapter": "02",
+   "status": "waiting",
+   "note": "Chapter 02 tail page. Built, captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "533": {
+   "id": "pw-expired",
+   "chapter": "02",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "534": {
+   "id": "pw-done",
+   "chapter": "02",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "535": {
+   "id": "terms-new",
+   "chapter": "02",
+   "status": "waiting",
+   "note": "Chapter 02 tail page. Built, captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "536": {
+   "id": "recovery-later",
+   "chapter": "02",
+   "status": "waiting",
+   "note": "Chapter 02 tail page. Built, captured with a six-panel sheet; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "signup"
+  },
+  "537": {
+   "id": "acct-expired",
+   "chapter": "02",
+   "status": "not_done",
+   "note": "no app capture yet",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "538": {
+   "id": "signout-alert",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "539": {
+   "id": "delete-account",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "540": {
+   "id": "delete-account-rest",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "541": {
+   "id": "delete-scheduled",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "542": {
+   "id": "settings-sheet-lang",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "543": {
+   "id": "settings-password",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "544": {
+   "id": "settings-verify",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "545": {
+   "id": "chat-notifs-one",
+   "chapter": "17",
+   "status": "waiting",
+   "note": "Chapter 17 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "settings17"
+  },
+  "546": {
+   "id": "state-offline",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "547": {
+   "id": "state-error",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "548": {
+   "id": "state-slow",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "549": {
+   "id": "state-maintenance",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "550": {
+   "id": "state-update",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "551": {
+   "id": "state-blocked",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "552": {
+   "id": "state-ratelimit",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "553": {
+   "id": "state-camera-denied",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "554": {
+   "id": "state-404",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "555": {
+   "id": "state-toasts",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "556": {
+   "id": "state-empty-saved",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "557": {
+   "id": "state-skeleton-chat",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "558": {
+   "id": "lib-loading",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "559": {
+   "id": "lib-errors",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "560": {
+   "id": "lib-forms",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "561": {
+   "id": "lib-confirms",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "562": {
+   "id": "lib-toasts",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "563": {
+   "id": "update-progress",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "564": {
+   "id": "feature-off",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "565": {
+   "id": "lib-layouts",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "566": {
+   "id": "outside-emails",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "567": {
+   "id": "outside-website",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "568": {
+   "id": "outside-safety-icons",
+   "chapter": "18",
+   "status": "waiting",
+   "note": "Chapter 18 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "states"
+  },
+  "569": {
+   "id": "admin-dashboard",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "570": {
+   "id": "admin-users",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "571": {
+   "id": "admin-user-detail",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "572": {
+   "id": "admin-user-actions",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "573": {
+   "id": "admin-grant-access",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "574": {
+   "id": "admin-scoped",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "575": {
+   "id": "admin-dept-open",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "576": {
+   "id": "admin-roles",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "577": {
+   "id": "admin-approvals",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "578": {
+   "id": "admin-signups",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "579": {
+   "id": "admin-signup-filter",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "580": {
+   "id": "admin-signup-remind",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "581": {
+   "id": "admin-approval-detail",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "582": {
+   "id": "admin-reject-reasons",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "583": {
+   "id": "admin-proof-open",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "584": {
+   "id": "admin-report-open",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "585": {
+   "id": "admin-anon-second",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "586": {
+   "id": "admin-appeal-open",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "587": {
+   "id": "admin-file-review",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "588": {
+   "id": "admin-flags",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "589": {
+   "id": "admin-flag-confirm",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "590": {
+   "id": "admin-partners",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "591": {
+   "id": "admin-ad-review",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "592": {
+   "id": "admin-library",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "593": {
+   "id": "admin-content",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "594": {
+   "id": "studio-compose",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "595": {
+   "id": "admin-partner-tabs",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "596": {
+   "id": "admin-web",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "597": {
+   "id": "support-open",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "598": {
+   "id": "admin-anon-reveal",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "599": {
+   "id": "admin-appeals",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "600": {
+   "id": "admin-departments",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "601": {
+   "id": "admin-groups",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "602": {
+   "id": "admin-group-open",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "603": {
+   "id": "admin-invites",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "604": {
+   "id": "admin-support",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "605": {
+   "id": "admin-health",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "606": {
+   "id": "admin-security",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "607": {
+   "id": "admin-twostep-signin",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "608": {
+   "id": "admin-moderation",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "609": {
+   "id": "admin-comments",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "610": {
+   "id": "admin-comment-open",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "611": {
+   "id": "admin-audit",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "612": {
+   "id": "admin-audit-detail",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "613": {
+   "id": "admin-data-requests",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "614": {
+   "id": "admin-keywords",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "615": {
+   "id": "admin-campaigns",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "616": {
+   "id": "admin-schools",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "617": {
+   "id": "mgmt-insights",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "618": {
+   "id": "mgmt-attendance",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "619": {
+   "id": "mgmt-channel",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "620": {
+   "id": "mgmt-channel-sent",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "621": {
+   "id": "mgmt-broadcast",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "622": {
+   "id": "mod-home",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "623": {
+   "id": "lect-questions",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "624": {
+   "id": "office-home",
+   "chapter": "19",
+   "status": "waiting",
+   "note": "Chapter 19 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "admin"
+  },
+  "625": {
+   "id": "sponsor-why",
+   "chapter": "21",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 21 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "626": {
+   "id": "deal-detail",
+   "chapter": "21",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 21 is not done; only an old side-by-side capture exists).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "627": {
+   "id": "sponsor-onboard",
+   "chapter": "21",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 21 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "628": {
+   "id": "sponsor-submitted",
+   "chapter": "21",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 21 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "629": {
+   "id": "sponsor-home",
+   "chapter": "21",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 21 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "630": {
+   "id": "business-billing",
+   "chapter": "21",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 21 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "631": {
+   "id": "sponsor-create",
+   "chapter": "21",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 21 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "632": {
+   "id": "sponsor-preview",
+   "chapter": "21",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 21 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "633": {
+   "id": "sponsor-pay",
+   "chapter": "21",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 21 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "634": {
+   "id": "sponsor-paid",
+   "chapter": "21",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 21 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "635": {
+   "id": "sponsor-results",
+   "chapter": "21",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 21 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "636": {
+   "id": "sponsor-redeem",
+   "chapter": "21",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 21 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "637": {
+   "id": "android-fingerprint",
+   "chapter": "22",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 22 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "638": {
+   "id": "android-permission",
+   "chapter": "22",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 22 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "639": {
+   "id": "android-notifs",
+   "chapter": "22",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 22 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "640": {
+   "id": "android-update",
+   "chapter": "22",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 22 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "641": {
+   "id": "android-more",
+   "chapter": "22",
+   "status": "not_done",
+   "note": "no app capture yet (chapter 22 is not done).",
+   "fresh_capture": false,
+   "fresh_folder": null
+  },
+  "642": {
+   "id": "lect-home",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "643": {
+   "id": "role-tools",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "644": {
+   "id": "classrep-home",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "645": {
+   "id": "class-moderate",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "646": {
+   "id": "classrep-approvals",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "647": {
+   "id": "classrep-post",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "648": {
+   "id": "ambassador-codes",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "649": {
+   "id": "office-hours",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "650": {
+   "id": "lect-answer",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "651": {
+   "id": "poll-new",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "652": {
+   "id": "lect-mark-correct",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "653": {
+   "id": "lect-file-verify",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "654": {
+   "id": "my-classes",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "655": {
+   "id": "announce-sent",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "656": {
+   "id": "notice-audience",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "657": {
+   "id": "office-request-open",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "658": {
+   "id": "lostfound-admin",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "659": {
+   "id": "mgmt-survey",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "660": {
+   "id": "mgmt-concern",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "661": {
+   "id": "emergency-compose",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "662": {
+   "id": "mod-report-open",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "663": {
+   "id": "lect-ask",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "664": {
+   "id": "office-post",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "665": {
+   "id": "notice-create",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "666": {
+   "id": "office-readcounts",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  },
+  "667": {
+   "id": "class-poll",
+   "chapter": "20",
+   "status": "waiting",
+   "note": "Chapter 20 was built by a code chat and is on main. Fresh app capture and six-panel sheet exist; waiting for sign-off.",
+   "fresh_capture": true,
+   "fresh_folder": "staff"
+  }
+ }
+}

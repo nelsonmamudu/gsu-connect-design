@@ -1,0 +1,37 @@
+{
+ "downloads": [
+  {
+   "id": "motion-pack",
+   "name": "Motion pack",
+   "file": "downloads/gsu-connect-motion-pack.zip",
+   "size": 304936,
+   "note": "docs/motion from GSU-Connect: the pattern library, tokens, per-chapter screen motion, QA checklist and demos.",
+   "in_git": true
+  },
+  {
+   "id": "door-book",
+   "name": "The Door Book materials",
+   "file": "downloads/door-book-materials.zip",
+   "size": 7153593,
+   "note": "docs/door-book from GSU-Connect: the 667-screen book, chapter notes, frames, registry and specs.",
+   "in_git": true
+  },
+  {
+   "id": "pdf",
+   "name": "Design against the app (PDF)",
+   "file": "downloads/design-against-the-app.pdf",
+   "size": 74380822,
+   "note": "The comparison PDF from comparison/design-vs-app/ in GSU-Connect.",
+   "in_git": true
+  },
+  {
+   "id": "everything",
+   "name": "Everything this site shows (one zip)",
+   "file": "downloads/gsu-connect-everything.zip",
+   "size": 206554461,
+   "note": "The Door Book designs, the GSU Connect app captures, the six-panel sheets and the Design against the app PDF in one zip.",
+   "in_git": false,
+   "too_big": true
+  }
+ ]
+}

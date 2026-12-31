@@ -1,0 +1,339 @@
+{
+ "source": "docs/door-book/ (flows and screens) and docs/motion/ (chapter tiers, signatures, rules)",
+ "chapters": [
+  {
+   "num": "01",
+   "id": "onboard",
+   "title": "Launch & Welcome",
+   "blurb": "Splash, three-swipe welcome and the single Get Started decision. Shows the feeling of the campus, not a feature list.",
+   "bench": "Apple onboarding restraint · BeReal ‘show don’t tell’ · Instagram first-run",
+   "tier": "expressive",
+   "signature": "Brand reveal: the Tether logo draws itself, then expands into the first screen. Welcome slides carry slow looping illustrations.",
+   "rules": [
+    "Splash max 700 ms. If the session restore finishes earlier, skip the hold, never later.",
+    "Welcome slides: parallax 0.3x for illustration vs text, loop illustration 2.4s, pause when off-screen.",
+    "Get Started button: Press, then Flow-step into sign-up."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/01-launch-and-welcome.md"
+  },
+  {
+   "num": "02",
+   "id": "auth",
+   "title": "Sign in & Sign up",
+   "blurb": "Matric/staff-ID sign-in, Face ID, recovery, and a six-step sign-up with verification, under-18 safer defaults, invite codes and the pending-review waiting room.",
+   "bench": "Sign in with Apple · WhatsApp verification · Monzo sign-up progress",
+   "tier": "standard",
+   "signature": "Calm and precise. Steps slide sideways with a progress bar that tweens; errors shake once and stop. Success is a Stamp, never confetti.",
+   "rules": [
+    "Code boxes: each digit drops in with Tap spring, focus ring slides to next box in 120ms.",
+    "Wrong code: Shake (6px, 3 cycles, 320ms) + red underline fade; clear boxes after 400ms.",
+    "Submit button becomes a spinner in place (width morph 220ms), never a separate screen."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/02-sign-in-and-sign-up.md"
+  },
+  {
+   "num": "03",
+   "id": "setup",
+   "title": "Fill My Feed & Permissions",
+   "blurb": "Department, interests and five connections so the feed is alive on first open, plus value-first system permission prompts.",
+   "bench": "Instagram/Threads interest pick · TikTok interest seeding · iOS permission HIG",
+   "tier": "standard",
+   "signature": "Choices feel instant (optimistic). Chips pop, the counter ring fills to 5, and “Feed ready” lands with one soft Spark.",
+   "rules": [
+    "Chips: scale 0.94 → 1 Snappy on select, accent fill cross-fades 140ms.",
+    "Counter ring: stroke-dashoffset tween 320ms per connection; at 5/5 ring pulses once.",
+    "Permission screens use an illustration loop (Coach), never full-screen particles."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/03-fill-my-feed-and-permissions.md"
+  },
+  {
+   "num": "04",
+   "id": "home",
+   "title": "Home",
+   "blurb": "For You, Connections and Campus tabs with Moments rings, gold notice rings, the Today card, reactions, polls, sponsored deals and every feed state.",
+   "bench": "Instagram Home · Threads · X For You/Connections · Snapchat Stories row",
+   "tier": "standard",
+   "signature": "The feed must feel weightless. Pull-to-refresh draws the Tether, likes Spark, counts tick, rings breathe. Nothing blocks scrolling.",
+   "rules": [
+    "Ring row: unseen rings rotate their gradient at 6s linear; seen rings are static grey.",
+    "Tab strip: pill morphs between For You / Connections / Campus (Tabs).",
+    "Anonymous card in feed enters with Veil (blur 10 → 0, 360ms) and no bounce.",
+    "Sponsored card: no special entrance. Equal citizen."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/04-home.md"
+  },
+  {
+   "num": "05",
+   "id": "post",
+   "title": "Posts & Comments",
+   "blurb": "Post detail, comments sheet, composer, threads and who-reacted lists.",
+   "bench": "Instagram comments sheet · Threads replies · TikTok comment drawer",
+   "tier": "standard",
+   "signature": "Comments rise as a 2-detent sheet that follows the finger. New replies slide in from the keyboard edge and highlight for 1.2s.",
+   "rules": [
+    "Comment sheet: detents 55% / 92%, spring Smooth, scrim 0 → 0.35.",
+    "Reply posted: row inserts with height 0 → auto (240ms) + highlight tint fade 1200ms.",
+    "Who-reacted list: stagger 30ms, max 8 rows."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/05-posts-and-comments.md"
+  },
+  {
+   "num": "06",
+   "id": "pulse",
+   "title": "Anonymous",
+   "blurb": "The anonymous campus feed with trust-building explainer, trending, voice-masked gist and sensitive-content safety.",
+   "bench": "Fizz · Yik Yak · X trending · Apple Privacy labels",
+   "tier": "soft",
+   "signature": "Anonymous is quieter and slower: Veil blur-ins, no bounce, no particles on the cards. Identity never animates in. Reactions are emoji only.",
+   "rules": [
+    "Veil: avatar slot shows a mask that dissolves in; never animate a real face/name in this chapter.",
+    "Gist posted: card drops into feed with a soft 8px rise, no confetti (privacy, not party).",
+    "Sensitive-content cover: blur(24px) → tap to reveal 280ms."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/06-anonymous.md"
+  },
+  {
+   "num": "07",
+   "id": "create",
+   "title": "Create",
+   "blurb": "Camera-first create: photo, video, text, poll, voice, gallery, edit, audience, anonymous toggle, upload progress and drafts.",
+   "bench": "Snapchat camera-first · Instagram create flow · BeReal capture",
+   "tier": "standard",
+   "signature": "Camera-first. Shutter flashes, the capture shrinks into the draft tray, composer media can be dragged to reorder, upload turns into a check.",
+   "rules": [
+    "Create (+) button rotates 45° into × while the menu sheet rises (Tab bar + Sheet together).",
+    "Shutter: white flash 90ms, capture scales to 64px and flies to the draft tray along an arc 420ms.",
+    "Upload: bar fills with real progress; at 100% bar morphs to a check (Upload)."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/07-create.md"
+  },
+  {
+   "num": "08",
+   "id": "moments",
+   "title": "Moments, Notices & Clips",
+   "blurb": "24-hour Moments, gold-ring official notice stories and a full-bleed vertical Clips viewer.",
+   "bench": "Instagram Stories · TikTok For You · Snapchat viewer gestures",
+   "tier": "expressive",
+   "signature": "Full-screen viewers morph from their ring or thumbnail. Segmented progress, tap zones, hold-to-pause, drag-down to dismiss.",
+   "rules": [
+    "Viewer open: ring/thumbnail → full screen Morph 360ms; background fades to black 240ms.",
+    "Tap right/left = next/prev with 90ms cross-fade; hold = pause (progress freezes); drag-down 120px = dismiss.",
+    "Gold notice story: ring colour #f5a300 pulses once on open."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/08-moments-notices-and-clips.md"
+  },
+  {
+   "num": "09",
+   "id": "explore",
+   "title": "Explore & Search",
+   "blurb": "Discovery hub, search states (recent, typing, results, empty) and people to connect with.",
+   "bench": "Instagram Explore · TikTok Discover · Apple Spotlight search",
+   "tier": "standard",
+   "signature": "Search expands in place, results stagger in, Connect uses the Tether join. Empty and no-result states have a gentle idle loop.",
+   "rules": [
+    "Search field: expands to full width as Cancel slides in from the right (240ms).",
+    "Results stagger 30ms, cap 8. “No results” uses Empty loop.",
+    "QR scan result: Stamp then push."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/09-explore-and-search.md"
+  },
+  {
+   "num": "10",
+   "id": "fun",
+   "title": "Clash, Daily Drop, Streaks & Wrapped",
+   "blurb": "The hook layer: department battles, daily ritual, streaks with milestones, Spotlight, Wrapped and Live rooms.",
+   "bench": "Duolingo streaks · Wordle share cards · Spotify Wrapped · Clubhouse rooms",
+   "tier": "expressive",
+   "signature": "The only chapter with a full celebration budget: Ember streaks, confetti, Clash tug-of-war, badge sheen, Wrapped stories.",
+   "rules": [
+    "Streak count: Ticker + Ember burst at milestones (7, 30, 100).",
+    "Clash bar: tug-of-war springs on each vote, leader colour on the left edge.",
+    "Wrapped: Story pattern, slide 5s each, bold type rises 24px with 60ms stagger.",
+    "Celebration budget: maximum 1 confetti per session per milestone."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/10-clash-daily-drop-streaks-and-wrapped.md"
+  },
+  {
+   "num": "11",
+   "id": "chats",
+   "title": "Chats",
+   "blurb": "Inbox, swipe actions, requests, threads with ticks, reactions, replies, voice notes, attachments, groups, course channels and calls.",
+   "bench": "iMessage · WhatsApp ticks & voice notes · Telegram speed · Discord roles",
+   "tier": "standard",
+   "signature": "Messaging is about trust. Sends fly from the composer, ticks cross-fade grey to green, swipe-to-reply tracks the finger, voice has a live waveform.",
+   "rules": [
+    "Inbox row: swipe reveals Mute / Archive / Delete, full swipe commits at 40% width.",
+    "Bubble send: scale 0.85 → 1 + rise 12px, Snappy; ticks cross-fade 140ms.",
+    "Reaction: long-press 350ms → tray scales in with 24ms stagger; landing emoji drops on the bubble.",
+    "Call screens: ringing pulse rings 1.6s loop, 3 rings offset 0.5s."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/11-chats.md"
+  },
+  {
+   "num": "12",
+   "id": "campus",
+   "title": "Campus Hub",
+   "blurb": "Today dashboard, timetable, notices, past questions, GPA, Study Library, focus, deals and campus map. Utility dressed as content.",
+   "bench": "Apple Wallet cards · Apple Health summary · Notion Calendar · Citymapper",
+   "tier": "standard",
+   "signature": "Utility dressed as content: cards rise in a stagger, rings and GPA numbers count up once, the Today header collapses into a compact bar.",
+   "rules": [
+    "Today card: parallax 0.9x on scroll; header collapses at 64px.",
+    "GPA ring and attendance ring draw once on first view, 700ms Calm ease.",
+    "Timetable “now” marker pulses softly (opacity 0.6 ↔ 1, 2s)."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/12-campus-hub.md"
+  },
+  {
+   "num": "13",
+   "id": "checkin",
+   "title": "Class Check-in",
+   "blurb": "Rotating-code attendance for students and lecturers: success, wrong code, GPS flag, live roster, projector mode and reports.",
+   "bench": "Apple Pay haptic success · Zoom roster · Kahoot join code",
+   "tier": "expressive",
+   "signature": "The Stamp lives here. A rotating code ring counts down; success stamps with a haptic; wrong code shakes once and clears.",
+   "rules": [
+    "Rotating code ring depletes linearly over 20s (the code rotates every 20 s), last 5s turns amber and ticks.",
+    "Success: Stamp (scale 1.35 → 1, rotate −8° → 0, ripple ring) + success haptic.",
+    "Wrong code or GPS flag: Shake once, then calm explanation. Never red flash."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/13-class-check-in.md"
+  },
+  {
+   "num": "14",
+   "id": "market",
+   "title": "Marketplace, Ride Share & Events",
+   "blurb": "Listings, selling, ride share to destinations outside GSU (split the fare) with trip chat, events and QR tickets.",
+   "bench": "Facebook Marketplace · Uber · Eventbrite · Apple Wallet tickets",
+   "tier": "standard",
+   "signature": "Listings morph from card to detail, tickets flip like passes, ride-fare split shows a number ticker. Money screens never bounce.",
+   "rules": [
+    "Listing card → detail uses shared Morph on the photo (360ms).",
+    "Ticket: Pass flip on drag, QR brightens to full on tap.",
+    "Fare split: numbers tick when passengers change.",
+    "Payment/confirm uses Stamp, no bounce."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/14-marketplace-ride-share-and-events.md"
+  },
+  {
+   "num": "15",
+   "id": "profile",
+   "title": "Profile & Identity",
+   "blurb": "Identity card, badges, themes, connect card, connections, private and lecturer profiles.",
+   "bench": "Instagram profile · Snapchat Bitmoji identity · Apple Fitness badges",
+   "tier": "standard",
+   "signature": "The identity card flips on drag, rings and badges idle softly, theme changes reveal in a circle from the tap point.",
+   "rules": [
+    "Identity card: drag horizontally = 3D flip (Pass flip), tilt follows pointer ±8°.",
+    "Badge shelf: new badge sheen sweeps once on first view.",
+    "Theme choose: circular reveal from the tapped swatch (Theme)."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/15-profile-and-identity.md"
+  },
+  {
+   "num": "16",
+   "id": "notifs",
+   "title": "Notifications & Widgets",
+   "blurb": "Activity feed, empty state, iOS lock-screen pushes and home-screen widgets.",
+   "bench": "iOS Notification Center · Instagram Activity · iOS widgets",
+   "tier": "standard",
+   "signature": "New items slide in at the top with a 1.2s tint. Swipe to mark read / delete. Widgets and lock-screen pushes are static art, not animated.",
+   "rules": [
+    "New notification row enters from the top with 1.2s accent tint.",
+    "Mark all read: dots shrink to 0 with 20ms stagger.",
+    "Lock-screen and widget frames are static, show them as reference only."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/16-notifications-and-widgets.md"
+  },
+  {
+   "num": "17",
+   "id": "settings",
+   "title": "Settings & Safety",
+   "blurb": "Native inset-grouped settings: account, privacy, notifications, appearance, data saver, safety centre, about and delete account.",
+   "bench": "iOS Settings · Apple Privacy · Instagram Safety",
+   "tier": "quiet",
+   "signature": "Settings are native and quiet: toggles slide, rows press, destructive confirms use the Modal. No particles, no springs beyond Tap.",
+   "rules": [
+    "Toggle: knob moves with Tap spring, track colour 140ms.",
+    "Destructive confirm = Modal (scale 0.94 → 1, scrim 0.4).",
+    "Delete account: still tier, fades only."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/17-settings-and-safety.md"
+  },
+  {
+   "num": "18",
+   "id": "states",
+   "title": "System States",
+   "blurb": "Offline, error, maintenance, update, suspended, rate-limit, permission denied, 404, toasts and empty-state library.",
+   "bench": "Apple HIG · Stripe error states · Linear empty states",
+   "tier": "quiet",
+   "signature": "Calm, honest, short. Offline banner slides down, errors fade in and shake once, maintenance and suspended screens are still.",
+   "rules": [
+    "Offline banner slides down 220ms from the top safe area and pushes content.",
+    "Toast: spring up from the bottom above the tab bar, 3s, swipe to dismiss.",
+    "Maintenance / Update / Suspended: 240ms fade, no loop, no illustration motion."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/18-system-states.md"
+  },
+  {
+   "num": "19",
+   "id": "admin",
+   "title": "Admin & Management Console",
+   "blurb": "Founder/admin tools (approvals, flags, moderation, audit) and management insights, designed for a phone.",
+   "bench": "Linear · Stripe Dashboard · Discord moderation",
+   "tier": "quiet",
+   "signature": "Dense tools, minimal motion: row swipe, toast confirms, 140ms fades, charts draw once. Power users must never wait on an animation.",
+   "rules": [
+    "Tables: row swipe actions (approve / flag).",
+    "Counts and charts draw once, 500ms.",
+    "Approvals: row collapses (height → 0, 200ms) after the Stamp mini (check draw 180ms)."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/19-admin-and-management-console.md"
+  },
+  {
+   "num": "21",
+   "id": "partners",
+   "title": "Sponsors & Partners",
+   "blurb": "How a local business becomes a partner, builds a deal, pays, gets reviewed and redeems it, plus what students see: the sponsored card, ‘Why am I seeing this?’ and the deal page.",
+   "bench": "Instagram Ads Manager · Apple Maps Guides · Uber Eats Partner",
+   "tier": "standard",
+   "signature": "Sponsored content gets the same motion as organic content, nothing louder. Redeem uses the Stamp. Payments never bounce.",
+   "rules": [
+    "Deal redeem: Stamp.",
+    "Partner dashboards: charts draw once.",
+    "Why am I seeing this: Sheet, no extra motion."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/21-sponsors-and-partners.md"
+  },
+  {
+   "num": "22",
+   "id": "android",
+   "title": "Android adaptations",
+   "blurb": "Where Android differs: fingerprint unlock, Material permission dialogs, the notification shade with inline reply and the Play Store update flow. Everything else follows the iPhone screens.",
+   "bench": "Material 3 · WhatsApp Android · Google Pay",
+   "tier": "standard",
+   "signature": "Same patterns, Material-flavoured edges: predictive back shrinks the page, the shade slides, dialogs scale from the centre.",
+   "rules": [
+    "Predictive back: page scales to 0.9 and shifts 8px while the back gesture is held.",
+    "Dialogs: scale 0.8 → 1 centre, 200ms standard.",
+    "Notification shade: inline reply slides open with Smooth spring."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/22-android-adaptations.md"
+  },
+  {
+   "num": "20",
+   "id": "staff",
+   "title": "Lecturer & Office Tools",
+   "blurb": "Teaching dashboard, announcements with read counts, nudges and live class polls.",
+   "bench": "Google Classroom · Slack announcements · Mentimeter",
+   "tier": "quiet",
+   "signature": "Teaching tools: poll bars fill live, read counts tick, announcements slide in. Quiet tier except the live poll results.",
+   "rules": [
+    "Live class poll: bars fill with Tap spring as votes arrive, numbers Ticker.",
+    "Announcement read count ticks up as people read.",
+    "Nudges: toast only."
+   ],
+   "motionDoc": "docs/motion/04-screen-motion/20-lecturer-and-office-tools.md"
+  }
+ ]
+}
